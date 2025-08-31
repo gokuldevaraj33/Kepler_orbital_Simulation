@@ -1,4 +1,3 @@
-# Kepler_orbital_Simulation
 # Kepler Orbit Simulation
 
 This project is a physics-accurate simulation of planetary orbits around the Sun, built using Pygame and Python. It uses the analytical solution of Kepler’s equations to model elliptical orbital paths and faithfully implements Kepler’s First, Second, and Third Laws of planetary motion.
